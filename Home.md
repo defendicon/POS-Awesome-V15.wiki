@@ -2,7 +2,11 @@
 
 An open‑source POS for ERPNext (v15) built with Vue.js + Vuetify
 
-Repo:POS-Awesome-V15License: GPL‑3.0Latest: See Releases in repo
+Repo:POS-Awesome-V15
+
+License: GPL‑3.0
+
+Latest: See Releases in repo
 
 
 ***
